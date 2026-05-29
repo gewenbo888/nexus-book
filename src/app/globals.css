@@ -1,0 +1,134 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --void: #070b14;
+  --vital: #e8c466;
+  --pulse: #ff6b8a;
+  --neuro: #9986ff;
+  --clinical: #5ddcff;
+  --bio: #34dba8;
+  --ghost: #ede2c8;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--void);
+  color: var(--ghost);
+}
+
+body {
+  background-color: #070b14;
+  background-image:
+    radial-gradient(ellipse 1200px 720px at 14% -10%, rgba(232, 196, 102, 0.18), transparent 60%),
+    radial-gradient(ellipse 980px 540px at 92% 4%,  rgba(255, 107, 138, 0.08), transparent 62%),
+    radial-gradient(ellipse 1100px 640px at 78% 96%, rgba(153, 134, 255, 0.10), transparent 60%),
+    radial-gradient(ellipse 1300px 720px at 24% 118%, rgba(52, 219, 168, 0.06), transparent 60%);
+  font-family: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  letter-spacing: 0.005em;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection { background: rgba(232, 196, 102, 0.40); color: #fff8e3; }
+
+/* display — scholarly serif, the book's voice */
+.display { font-family: "Cormorant Garamond", "Cormorant", ui-serif, Georgia, serif; font-weight: 600; letter-spacing: -0.005em; }
+.zh { font-family: "Noto Serif SC", serif; font-weight: 500; letter-spacing: 0; }
+.label-mono {
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  letter-spacing: 0.28em; text-transform: uppercase; font-size: 0.62rem; color: #f3d77c;
+}
+.mono { font-family: "JetBrains Mono", ui-monospace, monospace; }
+
+/* gold — the book accent */
+.vital-text {
+  color: #fae4a3;
+  text-shadow: 0 0 26px rgba(232, 196, 102, 0.55), 0 0 80px rgba(198, 154, 58, 0.30);
+}
+.pulse-text {
+  color: #ffb3c4;
+  text-shadow: 0 0 22px rgba(255, 107, 138, 0.5);
+}
+.neuro-text {
+  color: #d0c5ff;
+  text-shadow: 0 0 22px rgba(153, 134, 255, 0.5);
+}
+.clinical-text {
+  color: #b6f0ff;
+  text-shadow: 0 0 22px rgba(93, 220, 255, 0.5);
+}
+.bio-text {
+  color: #8aedd1;
+  text-shadow: 0 0 22px rgba(52, 219, 168, 0.45);
+}
+
+/* glass instrument panel — deep ink with a faint amber edge */
+.holo {
+  background: linear-gradient(155deg, rgba(28, 37, 66, 0.62), rgba(7, 11, 20, 0.92));
+  border: 1px solid rgba(243, 215, 124, 0.14);
+  backdrop-filter: blur(10px);
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+.holo:hover { border-color: rgba(232, 196, 102, 0.40); box-shadow: 0 0 40px -16px rgba(232, 196, 102, 0.5); }
+
+/* the book's divider — amber → violet → silicon-blue → crimson */
+.rule-life {
+  background: linear-gradient(90deg, transparent, rgba(232,196,102,0.7) 14%, rgba(153,134,255,0.55) 42%, rgba(93,220,255,0.55) 70%, rgba(255,107,138,0.45) 92%, transparent);
+}
+
+/* faint scriptorium grid */
+.grid-bg {
+  background-image:
+    linear-gradient(rgba(232, 196, 102, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(232, 196, 102, 0.04) 1px, transparent 1px);
+  background-size: 52px 52px;
+}
+
+/* network animation utility */
+@keyframes flow { to { stroke-dashoffset: -36; } }
+.flow { stroke-dasharray: 4 8; animation: flow 1.4s linear infinite; }
+
+@keyframes pulseGlow { 0%,100% { opacity: 0.45; } 50% { opacity: 1; } }
+.pulse-anim { animation: pulseGlow 2.4s ease-in-out infinite; }
+
+@keyframes beat { 0%,100% { transform: scale(1); } 14% { transform: scale(1.16); } 28% { transform: scale(1); } 42% { transform: scale(1.1); } 56% { transform: scale(1); } }
+.beat { animation: beat 1.6s ease-in-out infinite; transform-origin: center; }
+
+@keyframes drift { 0% { transform: translateY(0); } 50% { transform: translateY(-10px); } 100% { transform: translateY(0); } }
+.drift { animation: drift 7s ease-in-out infinite; }
+
+@keyframes riseIn { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: translateY(0); } }
+.rise-in { animation: riseIn 0.9s cubic-bezier(0.2,0.7,0.2,1) both; }
+.lang-fade { animation: riseIn 0.42s ease both; }
+
+@keyframes ticker { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+.ticker { animation: ticker 55s linear infinite; }
+
+@keyframes spinslow { to { transform: rotate(360deg); } }
+.spin-slow { animation: spinslow 28s linear infinite; transform-origin: center; }
+
+@keyframes breathe { 0%,100% { transform: scale(1); opacity: 0.78; } 50% { transform: scale(1.05); opacity: 1; } }
+.breathe { animation: breathe 7s ease-in-out infinite; transform-origin: center; }
+
+@keyframes shimmer { 0%,100% { opacity: 0.6; } 50% { opacity: 1; } }
+.shimmer { animation: shimmer 4.5s ease-in-out infinite; }
+
+@keyframes blink { 0%,49% { opacity: 1; } 50%,100% { opacity: 0; } }
+.caret { animation: blink 1s step-end infinite; }
+
+/* drop-cap for opening paragraphs */
+.dropcap::first-letter {
+  font-family: "Cormorant Garamond", "Cormorant", serif;
+  font-size: 4.6rem;
+  line-height: 0.85;
+  float: left;
+  padding: 0.35rem 0.7rem 0 0;
+  color: #f3d77c;
+  text-shadow: 0 0 22px rgba(232, 196, 102, 0.35);
+  font-weight: 600;
+}
+
+::-webkit-scrollbar { width: 10px; background: #070b14; }
+::-webkit-scrollbar-thumb { background: linear-gradient(180deg, #1c2542, #303a66); border-radius: 5px; }
+::-webkit-scrollbar-thumb:hover { background: #c69a3a; }

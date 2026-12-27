@@ -405,7 +405,7 @@ function Engine() {
           </h2>
           <p className="text-sm opacity-80 leading-relaxed mb-5">
             <T v={{
-              en: "After 29 days testing 87 live tools across 180 runs, we open-sourced all 83 MCP/x402 APIs and bundled 85 self-hosted kits ($59 vs $1,815 — save $1,756) plus the 180k-word Reality Sovereignty Digital OS ($29), so 100% margin stays yours.",
+              en: "After 29 days testing 87 live tools across 180 runs, we open-sourced all 87 MCP/x402 APIs and bundled 85 self-hosted kits ($59 vs $1,815 — save $1,756) plus the 180k-word Reality Sovereignty Digital OS ($29), so 100% margin stays yours.",
               zh: "经过 29 天 180 轮实测 87 款在线工具，所以我们将 87 个 MCP/x402 接口、85 套自托管源码包（$59 立省 $1,756，单买 $1,815）与 18 万字《现实主权》数字版（¥99 / $29）直接打包交付，利润 100% 归你。"
             }} />
           </p>

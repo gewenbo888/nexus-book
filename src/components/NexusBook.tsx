@@ -405,8 +405,8 @@ function Engine() {
           </h2>
           <p className="text-sm opacity-80 leading-relaxed mb-5">
             <T v={{
-              en: "After 29 days testing 87 live tools across 180 runs, we open-sourced all 87 MCP/x402 APIs and bundled 85 self-hosted kits ($59 vs $1,815 — save $1,756) plus the 180k-word Reality Sovereignty Digital OS ($29), so 100% margin stays yours.",
-              zh: "经过 29 天 180 轮实测 87 款在线工具，所以我们将 87 个 MCP/x402 接口、85 套自托管源码包（$59 立省 $1,756，单买 $1,815）与 18 万字《现实主权》数字版（¥99 / $29）直接打包交付，利润 100% 归你。"
+              en: "After 29 days testing 131 live tools across 180 runs, we open-sourced all 131 MCP/x402 APIs and bundled 129 self-hosted kits ($59 vs $2,651 — save $2,592) plus the 180k-word Reality Sovereignty Digital OS ($29), so 100% margin stays yours.",
+              zh: "经过 29 天 180 轮实测 131 款在线工具，所以我们将 131 个 MCP/x402 接口、129 套自托管源码包（$59 立省 $2,592，单买 $2,651）与 18 万字《现实主权》数字版（¥99 / $29）直接打包交付，利润 100% 归你。"
             }} />
           </p>
           <div className="grid sm:grid-cols-2 gap-3 mb-4">
@@ -415,13 +415,14 @@ function Engine() {
               <div className="text-sm md:text-base font-semibold mt-1"><T v={{ en: "Reality Sovereignty Digital Edition →", zh: "《现实主权》五卷本数字自贩机 →" }} /></div>
             </a>
             <a href="https://sovereign-ai.psyverse.fun/?src=nexus-book" target="_blank" rel="noopener noreferrer" className="block rounded-xl border border-white/15 bg-white/[0.04] p-4 hover:opacity-90 transition-opacity">
-              <div className="font-mono text-[10px] uppercase tracking-wider opacity-70"><T v={{ en: "PRODUCTION BUNDLE · $59 VS $1,815", zh: "生产源码合辑 · $59 对比 $1,815" }} /></div>
-              <div className="text-sm md:text-base font-semibold mt-1"><T v={{ en: "Sovereign AI Hub (87 Tools · 85 Kits) →", zh: "Sovereign AI Hub（87 工具 · 85 源码包）→" }} /></div>
+              <div className="font-mono text-[10px] uppercase tracking-wider opacity-70"><T v={{ en: "PRODUCTION BUNDLE · $59 VS $2,651", zh: "生产源码合辑 · $59 对比 $2,651" }} /></div>
+              <div className="text-sm md:text-base font-semibold mt-1"><T v={{ en: "Sovereign AI Hub (131 Tools · 129 Kits) →", zh: "Sovereign AI Hub（131 工具 · 129 源码包）→" }} /></div>
             </a>
           </div>
           <div className="flex flex-wrap gap-5 font-mono text-xs opacity-75">
-            <a href="https://psyverse.fun/pay?src=nexus-book&sku=sovereign-ai#arsenal" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4"><T v={{ en: "Unlock 85-Kit ($59) →", zh: "自贩机 85 件套 ($59) →" }} /></a>
+            <a href="https://psyverse.fun/pay?src=nexus-book&sku=sovereign-ai#arsenal" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4"><T v={{ en: "Unlock 129-Kit ($59) →", zh: "自贩机 129 件套 ($59) →" }} /></a>
             <a href="https://ai-for-money.psyverse.fun/?src=nexus-book" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4"><T v={{ en: "AI for Money Playbooks ↗", zh: "AI 搞钱实战配方库 ↗" }} /></a>
+            <a href="https://sovereign-ai.psyverse.fun/?src=nexus-book&tier=starter#bundle-checkout" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">$9 Top-5 Starter Pack →</a>
             <a href="https://psyverse.fun/payment?src=nexus-book" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4"><T v={{ en: "Official Settlement (WeChat · Alipay · USDC · PayPal) ↗", zh: "官方收款通道（微信 · 支付宝 · USDC · PayPal）↗" }} /></a>
           </div>
         </div>
